@@ -3,79 +3,140 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vozol Vitrin Mağazası</title>
+  <title>VOZOL AZ</title>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    body { background-color: #0b0f19; color: #fff; padding: 20px; }
-    
-    header { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px solid #1f293d; margin-bottom: 30px; }
-    .logo { font-size: 24px; font-weight: bold; color: #00e676; letter-spacing: 1px; }
-    
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; max-width: 1100px; margin: 0 auto; }
-    
-    .card { background: #131b2e; border-radius: 14px; padding: 16px; position: relative; border: 1px solid #1e293b; display: flex; flex-direction: column; justify-content: space-between; }
-    .badge { position: absolute; top: 12px; left: 12px; background: #00c853; color: #fff; font-size: 11px; font-weight: bold; padding: 4px 8px; border-radius: 6px; text-transform: uppercase; }
-    
-    .product-img { width: 100%; height: 220px; object-fit: contain; margin-bottom: 15px; border-radius: 8px; background-color: #0d1322; padding: 10px; }
-    .title { font-size: 18px; font-weight: bold; margin-bottom: 6px; color: #f8fafc; }
-    .desc { font-size: 13px; color: #94a3b8; margin-bottom: 15px; line-height: 1.4; }
-    
-    .price-box { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
-    .old-price { text-decoration: line-through; color: #64748b; font-size: 14px; }
-    .new-price { color: #00e676; font-size: 22px; font-weight: bold; }
-    
-    .order-btn { display: block; width: 100%; text-align: center; background: #25d366; color: #fff; text-decoration: none; padding: 12px; border-radius: 8px; font-weight: bold; transition: 0.3s; }
-    .order-btn:hover { background: #1eb954; }
+    body {
+      background-color: #0b0f19;
+      color: #ffffff;
+      font-family: sans-serif;
+      margin: 0;
+      padding: 15px;
+    }
+    h1 {
+      text-align: center;
+      color: #00e676;
+      margin-bottom: 20px;
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+    .box {
+      background-color: #131b2e;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .box img {
+      width: 100%;
+      height: 220px;
+      object-fit: contain;
+      border-radius: 8px;
+      background-color: #ffffff;
+    }
+    .name {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      color: #00e676;
+      margin: 8px 0 12px;
+    }
+    .btn {
+      display: block;
+      background-color: #25d366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
   </style>
 </head>
 <body>
 
-  <header>
-    <div class="logo">VOZOL AZ</div>
-  </header>
+  <h1>VOZOL AZ</h1>
 
-  <div class="grid">
-
-    <!-- Məhsul 1: Vozol 10000 -->
-    <div class="card">
-      <span class="badge">ENDİRİM</span>
-      <!--<img src="Screenshot_20261207_211026_Chrome.jpg" alt="Vozol 10000" class="product-img">
-
-
-      <img src="Screenshot_20261207_211026_Chrome.jpg" alt="Vozol 10000" class="product-img">
-
-      <div class="title">Vozol Star 10000</div>
-      <div class="desc">10.000 sorulumlu, təkrar şarj olunan birdəfəlik vape.</div>
-      
-      <div class="price-box">
-        <span class="old-price">50.0 ₼</span>
-        <span class="new-price">40.0 ₼</span>
-      </div>
-
-      <a href="https://wa.me/+1(873)2756440?text=Salam,%20Vozol%20Star%2010000%20(40%20AZN)%20sifariş%20etmək%20istəyirəm" class="order-btn" target="_blank">
-        WhatsApp ilə Sifariş Et
+  <div class="list">
+    <div class="box">
+      <img src="Screenshot_20261207_211026_Chrome.jpg" alt="Vozol 10000">
+      <div class="name">Vozol 10000</div>
+      <div class="price">30 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Vozol%2010000%20(30%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
       </a>
     </div>
 
-    <!-- Məhsul 2: Vozol 12000 / 20000 -->
-    <div class="card">
-      <span class="badge">ENDİRİM</span>
-      <img src="Screenshot_20261207_211120_Chrome.jpg" alt="Vozol 10000" class="product-img">
-
-      <div class="title">Vozol Vista 20000</div>
-      <div class="desc">20.000 sorulumlu, ekranlı və güc tənzimlənən model.</div>
-      
-      <div class="price-box">
-        <span class="old-price">55.0 ₼</span>
-        <span class="new-price">45.0 ₼</span>
-      </div>
-
-      <a href="https://wa.me/+1(873)2756440?text=Salam,%20Vozol%20Vista%2020000%20(45%20AZN)%20sifariş%20etmək%20istəyirəm" class="order-btn" target="_blank">
-        WhatsApp ilə Sifariş Et
+    <div class="box">
+      <img src="49307.jpg" alt="Vozol Gear Shisha 25000">
+      <div class="name">Vozol Gear Shisha 25000</div>
+      <div class="price">40 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Vozol%20Gear%20Shisha%2025000%20(40%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
       </a>
     </div>
 
+    <div class="box">
+      <img src="49304.jpg" alt="Vozol Gear Ice Sweet 50K">
+      <div class="name">Vozol Gear Ice Sweet 50K</div>
+      <div class="price">45 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Vozol%20Gear%20Ice%20Sweet%2050K%20(45%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
+      </a>
+    </div>
+
+    <div class="box">
+      <img src="49298.jpg" alt="Vozol GT">
+      <div class="name">Vozol GT</div>
+      <div class="price">40 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Vozol%20GT%20(40%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
+      </a>
+    </div>
+
+    <div class="box">
+      <img src="49295.jpg" alt="Pura Blueberry Ice">
+      <div class="name">Pura Blueberry Ice</div>
+      <div class="price">45 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Pura%20Blueberry%20Ice%20(45%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
+      </a>
+    </div>
+
+    <div class="box">
+      <img src="49286.jpg" alt="Elf Bar Ice King 30K">
+      <div class="name">Elf Bar Ice King 30K</div>
+      <div class="price">40 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Elf%20Bar%20Ice%20King%2030K%20(40%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
+      </a>
+    </div>
+
+    <div class="box">
+      <img src="49289.jpg" alt="Smok Novo + 10ml Yağ">
+      <div class="name">Smok Novo + 10ml Yağ</div>
+      <div class="price">45 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Smok%20Novo%20+%2010ml%20Yag%20(45%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
+      </a>
+    </div>
+
+    <div class="box">
+      <img src="49292.jpg" alt="Vozol Dəst">
+      <div class="name">Vozol Dəst</div>
+      <div class="price">40 ₼</div>
+      <a class="btn" href="https://wa.me/18732756440?text=Salam,%20Vozol%20Dest%20(40%20AZN)%20isteyirem" target="_blank">
+        WhatsApp Sifariş
+      </a>
+    </div>
   </div>
 
 </body>
 </html>
+
