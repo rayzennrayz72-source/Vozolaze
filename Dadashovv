@@ -1,1 +1,30 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dadashovv</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #0b0f19;
+      color: #ffffff;
+      font-family: sans-serif;
+    }
+    h1 {
+      font-size: 42px;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>dadashovv</h1>
+
+</body>
+</html>
 
